@@ -1,0 +1,6 @@
+{
+  "name": "FloodSense — Flood Monitoring & Risk Prediction",
+  "description": "Hydrological monitoring dashboard and real-time FastAPI machine learning flood-risk prediction frontend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

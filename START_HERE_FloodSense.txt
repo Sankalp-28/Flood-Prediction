@@ -1,0 +1,39 @@
+FLOODSENSE - LOCAL WINDOWS SETUP
+
+1. Extract the complete ZIP file to a normal folder, for example:
+   C:\FloodSense
+
+2. Install these prerequisites:
+   - Python 3.11 (select "Add Python to PATH" during installation)
+   - Node.js 22 LTS (npm is included)
+
+3. Open the extracted main folder.
+   You should see:
+   package.json
+   flood_rainfall_dataset.csv
+   backend\main.py
+   backend\flood_model.joblib
+   Start-FloodSense.bat
+
+4. Double-click Start-FloodSense.bat.
+   On the first run it creates backend\.venv and installs the Python
+   and Node dependencies. This may take several minutes.
+
+5. Keep both server terminal windows open.
+   Frontend:  http://127.0.0.1:3000
+   Backend:   http://127.0.0.1:8000
+   API docs:  http://127.0.0.1:8000/docs
+
+6. In FloodSense, the prediction API should be:
+   http://127.0.0.1:8000/predict
+
+To stop the app, close both server terminal windows.
+
+NOTES
+- This is local deployment on your own Windows computer, not public cloud hosting.
+- Do not move or delete the backend model or CSV dataset.
+- If Windows blocks the BAT file, right-click it and choose "Run".
+- If a port is already in use, close the other application using port 3000
+  or 8000 before restarting.
+- The ZIP's frontend script runs Vite on port 3000. Its FastAPI backend
+  runs on port 8000.
